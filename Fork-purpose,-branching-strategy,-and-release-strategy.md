@@ -10,4 +10,4 @@ We'd like to avoid drift from the upstream repo, and we'd like the opportunity t
 
 ## Release strategy
 
-Make GitHub releases to capture our deployed build state. Use the schema `{most recent upstream tag}-{git SHA of `main` if different than tag}-{nonce}`. For example: `4.1.10-abc1234-0` for a release branched from post-`4.1.10` commit `abc1234`. For a release that's branched directly from tag `4.1.10`, just name it `4.1.10-0`.
+Make GitHub releases to capture our deployed build state. Use the schema `{most recent upstream tag}-{git SHA if different than tag}-{nonce}`. For example: `4.1.10-abc1234-0` for a release branched from post-`4.1.10` commit `abc1234`. For a release that's branched directly from tag `4.1.10`, just name it `4.1.10-0`.
